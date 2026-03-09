@@ -1,0 +1,35 @@
+endpoints:
+  - name: GitHub API
+    url: https://api.github.com
+    interval_seconds: 30
+    timeout_seconds: 10
+    expected_status: 200
+    degraded_latency_ms: 800
+
+  - name: JSONPlaceholder
+    url: https://jsonplaceholder.typicode.com/posts/1
+    interval_seconds: 30
+    timeout_seconds: 5
+    expected_status: 200
+    degraded_latency_ms: 500
+
+  - name: httpbin
+    url: https://httpbin.org/get
+    interval_seconds: 60
+    timeout_seconds: 10
+    expected_status: 200
+    degraded_latency_ms: 1000
+
+  - name: PokeAPI
+    url: https://pokeapi.co/api/v2/pokemon/pikachu
+    interval_seconds: 30
+    timeout_seconds: 5
+    expected_status: 200
+    degraded_latency_ms: 600
+
+  - name: CoinGecko API
+    url: https://api.coingecko.com/api/v3/ping
+    interval_seconds: 60
+    timeout_seconds: 10
+    expected_status: 200
+    degraded_latency_ms: 800
